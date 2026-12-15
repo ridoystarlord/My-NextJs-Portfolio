@@ -76,13 +76,6 @@ const journey = [
       "Started as Full Stack Developer, designing and implementing backend architecture for e-commerce platforms.",
     icon: FaLightbulb,
   },
-  // {
-  //   year: "2024",
-  //   title: "Co-founded Softs.ai",
-  //   description:
-  //     "Launched product-based startup with 2 co-founders as CTO, building innovative SaaS products with focus on backend architecture.",
-  //   icon: FaAward,
-  // },
 ];
 
 const companies = [
@@ -94,14 +87,6 @@ const companies = [
     description:
       "Designing and implementing scalable backend architecture for e-commerce solutions. Working with NestJS, Go, PostgreSQL, and microservices.",
   },
-  // {
-  //   name: "Softs.ai",
-  //   role: "Co-founder & CTO",
-  //   period: "January 2024 - Present",
-  //   location: "Bangladesh",
-  //   description:
-  //     "Product-based startup with 3 co-founders. Building innovative SaaS products including Retail Pilot, Accounting Pilot, and Message Pilot. Leading backend architecture design, database modeling, and system scalability.",
-  // },
   {
     name: "Workspace Infotech Limited",
     role: "Junior Software Engineer",

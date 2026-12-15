@@ -37,9 +37,9 @@ Visit: [ridoy.dev](https://ridoy.dev)
 
 **Showcased Projects:**
 
-- Retail Pilot (POS System)
-- Accounting Pilot (Accounting Software)
-- Message Pilot (Omnichannel Messaging)
+- Retail POS System (POS System)
+- Accounting Suite (Accounting Software)
+- Omnichannel Messenger (Omnichannel Messaging)
 - Sender Bee (Email Marketing)
 - Shopify Apps & Hydrogen Stores
 - Custom Backend Solutions

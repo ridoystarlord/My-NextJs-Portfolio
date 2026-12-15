@@ -93,7 +93,7 @@ const agileMethodology = [
 
 const featuredProjects = [
   {
-    title: "Retail Pilot",
+    title: "Retail POS System",
     description:
       "Advanced POS System with inventory management, real-time analytics, and multi-store support",
     tech: ["Next.js", "Node.js", "PostgreSQL", "Redis"],
@@ -101,7 +101,7 @@ const featuredProjects = [
     icon: FaBolt,
   },
   {
-    title: "Accounting Pilot",
+    title: "Accounting Suite",
     description:
       "Comprehensive accounting software with automated bookkeeping and financial reporting",
     tech: ["React", "NestJS", "PostgreSQL", "Docker"],
@@ -109,7 +109,7 @@ const featuredProjects = [
     icon: FaShieldAlt,
   },
   {
-    title: "Message Pilot",
+    title: "Omnichannel Messenger",
     description:
       "Omnichannel messaging platform integrating WhatsApp, Email, and SMS in one dashboard",
     tech: ["Next.js", "Go", "MongoDB", "Redis"],
@@ -192,10 +192,6 @@ export default function Home() {
                 transition={{ delay: 0.5 }}
                 className="mb-8"
               >
-                {/* <p className="text-lg text-gray-700 dark:text-gray-300 mb-2">
-                  🚀 Co-founder & CTO at{" "}
-                  <span className="font-bold text-brand-primary">Softs.ai</span>
-                </p> */}
                 <p className="text-lg text-gray-700 dark:text-gray-300">
                   💼 Full Stack Developer at{" "}
                   <span className="font-bold text-brand-secondary">

@@ -33,7 +33,7 @@ import {
 
 const projects = [
   {
-    title: "Retail Pilot",
+    title: "Retail POS System",
     category: "SaaS Platform",
     description:
       "Advanced Point of Sale (POS) system with comprehensive inventory management, real-time analytics, multi-store support, and customer relationship management. Built for retail businesses to streamline operations and boost sales.",
@@ -55,12 +55,12 @@ const projects = [
     ],
     gradient: "bg-brand-gradient-full",
     icon: FaBolt,
-    demoUrl: "https://retailpilot.demo",
+    demoUrl: "https://retailpos.demo",
     caseStudyUrl: "#",
     type: "featured",
   },
   {
-    title: "Accounting Pilot",
+    title: "Accounting Suite",
     category: "Finance Software",
     description:
       "Comprehensive accounting software with automated bookkeeping, financial reporting, tax management, and expense tracking. Designed for SMEs to manage their finances efficiently.",
@@ -82,12 +82,12 @@ const projects = [
     ],
     gradient: "from-green-600 via-teal-600 to-blue-600",
     icon: FaShieldAlt,
-    demoUrl: "https://accountingpilot.demo",
+    demoUrl: "https://accountingsuite.demo",
     caseStudyUrl: "#",
     type: "featured",
   },
   {
-    title: "Message Pilot",
+    title: "Omnichannel Messenger",
     category: "Communication Platform",
     description:
       "Omnichannel messaging platform integrating WhatsApp, Email, SMS, and live chat in a unified dashboard. Perfect for businesses to manage customer communications efficiently.",
@@ -109,7 +109,7 @@ const projects = [
     ],
     gradient: "from-cyan-600 via-teal-600 to-red-600",
     icon: FaCog,
-    demoUrl: "https://messagepilot.demo",
+    demoUrl: "https://omnichannelmessenger.demo",
     caseStudyUrl: "#",
     type: "featured",
   },
