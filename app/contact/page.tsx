@@ -19,21 +19,21 @@ const contactInfo = [
   {
     icon: FaEnvelope,
     title: "Email",
-    value: "hello@ridoy.dev",
-    link: "mailto:hello@ridoy.dev",
+    value: "ridoy.starlord@gmail.com",
+    link: "mailto:ridoy.starlord@gmail.com",
     gradient: "from-emerald-500 to-cyan-500",
   },
   {
     icon: FaPhone,
     title: "Phone",
-    value: "+880 1XXX-XXXXXX",
-    link: "tel:+8801XXXXXXXXX",
+    value: "+880 1785-706971",
+    link: "tel:+8801785706971",
     gradient: "from-green-500 to-emerald-500",
   },
   {
     icon: FaMapMarkerAlt,
     title: "Location",
-    value: "Dhaka, Bangladesh",
+    value: "Tangail, Dhaka, Bangladesh",
     link: "#",
     gradient: "from-red-500 to-pink-500",
   },
@@ -43,38 +43,26 @@ const socialLinks = [
   {
     icon: FaGithub,
     name: "GitHub",
-    link: "https://github.com/ridoy",
+    link: "https://github.com/ridoystarlord",
     color: "#333",
   },
   {
     icon: FaLinkedin,
     name: "LinkedIn",
-    link: "https://linkedin.com/in/ridoy",
+    link: "https://www.linkedin.com/in/ridoystarlord2/",
     color: "#0077B5",
-  },
-  {
-    icon: FaTwitter,
-    name: "Twitter",
-    link: "https://twitter.com/ridoy",
-    color: "#1DA1F2",
   },
   {
     icon: FaTelegram,
     name: "Telegram",
-    link: "https://t.me/ridoy",
+    link: "https://t.me/ridoystarlord",
     color: "#0088cc",
   },
   {
     icon: FaWhatsapp,
     name: "WhatsApp",
-    link: "https://wa.me/8801XXXXXXXXX",
+    link: "https://wa.me/8801785706971",
     color: "#25D366",
-  },
-  {
-    icon: SiDiscord,
-    name: "Discord",
-    link: "https://discord.com/users/ridoy",
-    color: "#5865F2",
   },
 ];
 
@@ -114,8 +102,8 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen pt-32 pb-20">
       {/* Hero Section */}
-      <section className="relative overflow-hidden mb-20">
-        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-cyan-50 to-teal-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10" />
+      <section className="relative overflow-hidden mb-20 py-20">
+        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-gray-900 dark:via-teal-900/20 dark:to-cyan-900/20 -z-10" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -128,13 +116,13 @@ export default function ContactPage() {
               initial={{ opacity: 0, scale: 0.5 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2 }}
-              className="inline-block px-4 py-2 bg-linear-to-r from-emerald-600 to-teal-600 text-white rounded-full text-sm font-medium shadow-lg mb-6"
+              className="inline-block px-4 py-2 bg-brand-gradient text-white rounded-full text-sm font-medium shadow-lg mb-6"
             >
               Get In Touch
             </motion.span>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="bg-linear-to-r from-emerald-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
+              <span className="text-brand-gradient">
                 Let&apos;s Work Together
               </span>
             </h1>
@@ -205,7 +193,7 @@ export default function ContactPage() {
                   required
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-purple-600 transition-all"
+                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-teal-600 transition-all"
                   placeholder="John Doe"
                 />
               </div>
@@ -224,7 +212,7 @@ export default function ContactPage() {
                   required
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-purple-600 transition-all"
+                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-teal-600 transition-all"
                   placeholder="john@example.com"
                 />
               </div>
@@ -243,7 +231,7 @@ export default function ContactPage() {
                   required
                   value={formData.subject}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-purple-600 transition-all"
+                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-teal-600 transition-all"
                   placeholder="Project Inquiry"
                 />
               </div>
@@ -262,7 +250,7 @@ export default function ContactPage() {
                   rows={6}
                   value={formData.message}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-purple-600 transition-all resize-none"
+                  className="w-full px-4 py-3 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:border-teal-600 transition-all resize-none"
                   placeholder="Tell me about your project..."
                 />
               </div>
@@ -272,7 +260,7 @@ export default function ContactPage() {
                 disabled={isSubmitting}
                 whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
                 whileTap={{ scale: isSubmitting ? 1 : 0.98 }}
-                className={`w-full px-8 py-4 bg-linear-to-r from-emerald-600 to-teal-600 text-white rounded-full font-semibold text-lg shadow-xl hover:shadow-2xl transition-all flex items-center justify-center space-x-2 ${
+                className={`w-full px-8 py-4 bg-brand-gradient text-white rounded-full font-semibold text-lg shadow-xl hover:shadow-2xl transition-all flex items-center justify-center space-x-2 ${
                   isSubmitting ? "opacity-70 cursor-not-allowed" : ""
                 }`}
               >
@@ -354,7 +342,7 @@ export default function ContactPage() {
             </div>
 
             {/* Additional Info */}
-            <div className="bg-linear-to-br from-emerald-600 via-cyan-600 to-teal-600 rounded-3xl p-8 text-white">
+            <div className="bg-brand-gradient-full rounded-3xl p-8 text-white">
               <h3 className="text-2xl font-bold mb-4">Quick Response</h3>
               <p className="mb-4 leading-relaxed">
                 I typically respond to inquiries within 24 hours. For urgent
@@ -388,7 +376,7 @@ export default function ContactPage() {
           className="text-center mb-12"
         >
           <h2 className="text-4xl font-bold mb-4">
-            <span className="bg-linear-to-r from-emerald-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
+            <span className="text-brand-gradient">
               Frequently Asked Questions
             </span>
           </h2>

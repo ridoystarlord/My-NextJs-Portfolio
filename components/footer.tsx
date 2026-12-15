@@ -28,13 +28,12 @@ const footerLinks = {
 };
 
 const socialLinks = [
-  { icon: FaGithub, href: "https://github.com/ridoy", label: "GitHub" },
+  { icon: FaGithub, href: "https://github.com/ridoystarlord", label: "GitHub" },
   {
     icon: FaLinkedin,
-    href: "https://linkedin.com/in/ridoy",
+    href: "https://www.linkedin.com/in/ridoystarlord2/",
     label: "LinkedIn",
   },
-  { icon: FaTwitter, href: "https://twitter.com/ridoy", label: "Twitter" },
 ];
 
 export default function Footer() {
@@ -60,9 +59,8 @@ export default function Footer() {
               Ridoy.dev
             </h3>
             <p className="text-gray-300 mb-4 leading-relaxed">
-              Co-founder & CTO of Softs.ai. Full Stack Developer at Bevy
-              Commerce. Specializing in backend architecture, databases, and
-              scalable systems.
+              Full Stack Developer at Bevy Commerce. Building world-class web
+              applications.
             </p>
             <div className="flex items-center space-x-4 text-2xl">
               <SiReact className="text-emerald-400" />
@@ -126,15 +124,25 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center space-x-3 text-gray-300">
                 <FaEnvelope className="text-emerald-400" />
-                <span>hello@ridoy.dev</span>
+                <a
+                  href="mailto:ridoy.starlord@gmail.com"
+                  className="hover:text-emerald-400 transition-colors"
+                >
+                  ridoy.starlord@gmail.com
+                </a>
               </li>
               <li className="flex items-center space-x-3 text-gray-300">
                 <FaPhone className="text-green-400" />
-                <span>+880 1XXX-XXXXXX</span>
+                <a
+                  href="tel:+8801785706971"
+                  className="hover:text-green-400 transition-colors"
+                >
+                  +880 1785-706971
+                </a>
               </li>
               <li className="flex items-center space-x-3 text-gray-300">
                 <FaMapMarkerAlt className="text-red-400" />
-                <span>Dhaka, Bangladesh</span>
+                <span>Tangail, Dhaka, Bangladesh</span>
               </li>
             </ul>
 
