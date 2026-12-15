@@ -12,6 +12,7 @@ import {
   FaCode,
   FaLightbulb,
   FaTrophy,
+  FaAws,
 } from "react-icons/fa";
 import {
   SiNestjs,
@@ -32,7 +33,6 @@ import {
   SiTailwindcss,
   SiFramer,
   SiDocker,
-  SiAmazon,
   SiVercel,
   SiGithubactions,
   SiShopify,
@@ -128,7 +128,7 @@ const allSkills = [
   { name: "Express.js", icon: SiExpress, color: "#000000" },
   { name: "Python", icon: SiPython, color: "#3776AB" },
   { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
-  { name: "AWS", icon: SiAmazon, color: "#FF9900" },
+  { name: "AWS", icon: FaAws, color: "#FF9900" },
   { name: "GraphQL", icon: SiGraphql, color: "#E10098" },
   { name: "Shopify", icon: SiShopify, color: "#96BF48" },
   { name: "Vercel", icon: SiVercel, color: "#000000" },

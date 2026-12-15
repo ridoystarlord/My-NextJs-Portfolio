@@ -14,7 +14,6 @@ import {
   SiMongodb,
   SiRedis,
   SiDocker,
-  SiAmazon,
   SiShopify,
   SiPrisma,
   SiExpress,
@@ -34,6 +33,7 @@ import {
   FaBolt,
   FaShieldAlt,
   FaCog,
+  FaAws,
 } from "react-icons/fa";
 
 const techStack = [
@@ -55,7 +55,7 @@ const techStack = [
   { icon: SiRabbitmq, name: "RabbitMQ", color: "#FF6600" },
   { icon: SiRedis, name: "BullMQ", color: "#DC382D" },
   { icon: SiDocker, name: "Docker", color: "#2496ED" },
-  { icon: SiAmazon, name: "AWS", color: "#FF9900" },
+  { icon: FaAws, name: "AWS", color: "#FF9900" },
   { icon: SiVercel, name: "Vercel", color: "#000000" },
   { icon: SiGithubactions, name: "GitHub Actions", color: "#2088FF" },
 ];
