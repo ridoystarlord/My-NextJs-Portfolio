@@ -11,7 +11,7 @@ const galleryItems = [
     title: "Modern Dashboard Design",
     category: "UI/UX",
     thumbnail: "🎨",
-    gradient: "from-emerald-500 to-teal-600",
+    gradient: "from-blue-500 to-purple-600",
   },
   {
     id: 2,
@@ -27,7 +27,7 @@ const galleryItems = [
     title: "App Demo Walkthrough",
     category: "Product Demo",
     thumbnail: "🎬",
-    gradient: "from-cyan-500 to-teal-600",
+    gradient: "from-purple-500 to-pink-600",
   },
   {
     id: 4,
@@ -51,7 +51,7 @@ const galleryItems = [
     title: "Development Process",
     category: "Behind the Scenes",
     thumbnail: "⚙️",
-    gradient: "from-emerald-500 to-teal-600",
+    gradient: "from-indigo-500 to-purple-600",
   },
 ];
 
@@ -133,7 +133,7 @@ export default function GalleryPage() {
     <div className="min-h-screen pt-32 pb-20">
       {/* Hero Section */}
       <section className="relative overflow-hidden mb-20 py-20">
-        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-gray-900 dark:via-teal-900/20 dark:to-cyan-900/20 -z-10" />
+        <div className="absolute inset-0 bg-linear-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -152,7 +152,7 @@ export default function GalleryPage() {
             </motion.span>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="bg-linear-to-r from-emerald-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
                 Gallery & Testimonials
               </span>
             </h1>

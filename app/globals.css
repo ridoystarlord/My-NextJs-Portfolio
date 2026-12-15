@@ -93,9 +93,9 @@
                   bg-brand-gradient-full (primary→secondary→tertiary)
                   text-brand-gradient (gradient text effect)
   ======================================== */
-  --color-primary: #10b981; /* Emerald */
-  --color-secondary: #14b8a6; /* Teal */
-  --color-tertiary: #06b6d4; /* Cyan */
+  --color-primary: #3b82f6; /* Blue */
+  --color-secondary: #8b5cf6; /* Purple */
+  --color-tertiary: #ec4899; /* Pink */
   --color-accent-1: #10b981; /* Emerald */
   --color-accent-2: #06b6d4; /* Cyan */
   --color-accent-3: #14b8a6; /* Teal */
@@ -181,10 +181,10 @@ body {
 @keyframes glow {
   0%,
   100% {
-    box-shadow: 0 0 20px rgba(20, 184, 166, 0.5);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
   }
   50% {
-    box-shadow: 0 0 40px rgba(20, 184, 166, 0.8);
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.8);
   }
 }
 
@@ -293,7 +293,7 @@ body {
 
 .card-hover:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(20, 184, 166, 0.3);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
 }
 
 /* Marquee Animation */

@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "app/page.tsx"
+        ],
+        "createdAt": "2026-12-15T07:55:22.138Z",
+        "reason": "user confirmed: wants the original blue/purple/pink palette kept"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "app/projects/page.tsx"
+        ],
+        "createdAt": "2026-12-15T07:55:22.153Z",
+        "reason": "user confirmed: wants the original blue/purple/pink palette kept"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "app/gallery/page.tsx"
+        ],
+        "createdAt": "2026-12-15T07:55:22.164Z",
+        "reason": "user confirmed: wants the original blue/purple/pink palette kept"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "app/blog/page.tsx"
+        ],
+        "createdAt": "2026-12-15T07:55:22.176Z",
+        "reason": "user confirmed: wants the original blue/purple/pink palette kept"
+      }
+    ]
+  }
+}

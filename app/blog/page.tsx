@@ -28,7 +28,7 @@ const blogPosts = [
     readTime: "12 min read",
     image:
       "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&auto=format&fit=crop",
-    gradient: "from-emerald-500 to-teal-600",
+    gradient: "from-blue-500 to-purple-600",
   },
   {
     id: 3,
@@ -52,7 +52,7 @@ const blogPosts = [
     readTime: "10 min read",
     image:
       "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&auto=format&fit=crop",
-    gradient: "from-emerald-600 to-teal-600",
+    gradient: "from-blue-600 to-indigo-600",
   },
   {
     id: 5,
@@ -64,7 +64,7 @@ const blogPosts = [
     readTime: "9 min read",
     image:
       "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&auto=format&fit=crop",
-    gradient: "from-emerald-600 to-teal-600",
+    gradient: "from-indigo-600 to-purple-600",
   },
   {
     id: 6,
@@ -107,7 +107,7 @@ export default function BlogPage() {
     <div className="min-h-screen pt-32">
       {/* Hero Section */}
       <section className="relative overflow-hidden mb-20 py-20">
-        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-gray-900 dark:via-teal-900/20 dark:to-cyan-900/20 -z-10" />
+        <div className="absolute inset-0 bg-linear-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -147,7 +147,7 @@ export default function BlogPage() {
                 placeholder="Search articles..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-full text-gray-900 dark:text-white focus:outline-none focus:border-teal-600 transition-all"
+                className="w-full pl-12 pr-4 py-4 bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-full text-gray-900 dark:text-white focus:outline-none focus:border-purple-600 transition-all"
               />
             </motion.div>
           </motion.div>
@@ -222,7 +222,7 @@ export default function BlogPage() {
 
                     {/* Content */}
                     <div className="p-6 flex-1 flex flex-col">
-                      <h3 className="text-xl font-bold mb-3 text-gray-900 dark:text-white group-hover:text-brand-primary dark:group-hover:text-emerald-400 transition-colors">
+                      <h3 className="text-xl font-bold mb-3 text-gray-900 dark:text-white group-hover:text-brand-primary dark:group-hover:text-blue-400 transition-colors">
                         {post.title}
                       </h3>
                       <p className="text-gray-600 dark:text-gray-400 mb-4 leading-relaxed flex-1">

@@ -166,7 +166,7 @@ export default function AboutPage() {
     <div className="min-h-screen pt-32">
       {/* Hero Section */}
       <section className="relative overflow-hidden mb-20 py-20">
-        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-gray-900 dark:via-teal-900/20 dark:to-cyan-900/20 -z-10" />
+        <div className="absolute inset-0 bg-linear-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -220,7 +220,7 @@ export default function AboutPage() {
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="px-8 py-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-2 border-gray-300 dark:border-gray-600 rounded-full font-semibold text-lg hover:border-brand-secondary dark:hover:border-teal-400 transition-all"
+                    className="px-8 py-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-2 border-gray-300 dark:border-gray-600 rounded-full font-semibold text-lg hover:border-brand-secondary dark:hover:border-purple-400 transition-all"
                   >
                     View Projects
                   </motion.button>
@@ -268,7 +268,7 @@ export default function AboutPage() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-              <span className="bg-linear-to-r from-emerald-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
                 My Journey
               </span>
             </h2>
@@ -358,7 +358,7 @@ export default function AboutPage() {
                     <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                       {company.name}
                     </h3>
-                    <p className="text-lg text-brand-primary dark:text-emerald-400 font-semibold">
+                    <p className="text-lg text-brand-primary dark:text-blue-400 font-semibold">
                       {company.role}
                     </p>
                   </div>
@@ -384,9 +384,9 @@ export default function AboutPage() {
       <section className="py-20 bg-gray-50 dark:bg-gray-900/50 relative overflow-hidden">
         {/* Animated Background Blobs */}
         <div className="absolute inset-0 opacity-30">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob" />
-          <div className="absolute top-40 right-10 w-72 h-72 bg-teal-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000" />
-          <div className="absolute bottom-20 left-1/2 w-72 h-72 bg-cyan-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000" />
+          <div className="absolute top-20 left-10 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob" />
+          <div className="absolute top-40 right-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000" />
+          <div className="absolute bottom-20 left-1/2 w-72 h-72 bg-pink-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000" />
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -425,7 +425,7 @@ export default function AboutPage() {
                     <Tooltip key={`${skill.name}-${idx}`}>
                       <TooltipTrigger asChild>
                         <div className="relative group/icon cursor-pointer shrink-0">
-                          <div className="w-20 h-20 bg-white dark:bg-gray-800 rounded-2xl flex items-center justify-center shadow-lg hover:shadow-xl transition-all border-2 border-transparent hover:border-brand-secondary dark:hover:border-teal-500 hover:scale-110">
+                          <div className="w-20 h-20 bg-white dark:bg-gray-800 rounded-2xl flex items-center justify-center shadow-lg hover:shadow-xl transition-all border-2 border-transparent hover:border-brand-secondary dark:hover:border-purple-500 hover:scale-110">
                             <skill.icon
                               className="text-5xl transition-all"
                               style={{ color: skill.color }}

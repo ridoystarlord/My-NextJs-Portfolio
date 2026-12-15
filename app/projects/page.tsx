@@ -107,7 +107,7 @@ const projects = [
       { icon: SiDocker, name: "Docker" },
       { icon: SiGraphql, name: "GraphQL" },
     ],
-    gradient: "from-cyan-600 via-teal-600 to-red-600",
+    gradient: "from-purple-600 via-pink-600 to-red-600",
     icon: FaCog,
     demoUrl: "https://omnichannelmessenger.demo",
     caseStudyUrl: "#",
@@ -185,7 +185,7 @@ const projects = [
       { icon: SiGraphql, name: "GraphQL" },
       { icon: SiTypescript, name: "TypeScript" },
     ],
-    gradient: "from-emerald-600 via-cyan-600 to-teal-600",
+    gradient: "from-indigo-600 via-purple-600 to-pink-600",
     icon: FaStore,
     demoUrl: "https://hydrogen-demo.myshopify.com",
     caseStudyUrl: "#",
@@ -210,7 +210,7 @@ const projects = [
       { icon: SiRedis, name: "Redis" },
       { icon: SiDocker, name: "Docker" },
     ],
-    gradient: "from-cyan-500 via-emerald-500 to-teal-500",
+    gradient: "from-cyan-500 via-blue-500 to-indigo-500",
     icon: FaChartBar,
     demoUrl: "https://analytics-demo.com",
     caseStudyUrl: "#",
@@ -248,7 +248,7 @@ export default function ProjectsPage() {
     <div className="min-h-screen pt-32">
       {/* Hero Section */}
       <section className="relative overflow-hidden mb-20 py-20">
-        <div className="absolute inset-0 bg-linear-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-gray-900 dark:via-teal-900/20 dark:to-cyan-900/20 -z-10" />
+        <div className="absolute inset-0 bg-linear-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-purple-900/20 dark:to-pink-900/20 -z-10" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
